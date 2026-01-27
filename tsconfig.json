@@ -7,7 +7,7 @@
     "skipLibCheck": true,
     "allowJs": false,
     "esModuleInterop": true,
-    "moduleResolution": "Bundler",
+    "moduleResolution": "node",
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
