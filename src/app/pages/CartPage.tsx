@@ -3,7 +3,7 @@ import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
 import { Button } from '../components/ui/button';
 import { Trash2, Plus, Minus } from 'lucide-react';
-import { useCart } from '@/hooks/useCart';
+import { useCart } from '../../hooks/useCart';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 
 export function CartPage() {

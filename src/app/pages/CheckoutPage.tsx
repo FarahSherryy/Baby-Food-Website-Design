@@ -3,8 +3,8 @@ import { useNavigate } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
 import { Button } from '../components/ui/button';
-import { useCart } from '@/hooks/useCart';
-import { supabase } from '@/lib/supabase';
+import { useCart } from '../../hooks/useCart';
+import { supabase } from '../../lib/supabase';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 
 export function CheckoutPage() {
