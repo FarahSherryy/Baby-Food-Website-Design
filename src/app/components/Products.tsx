@@ -238,7 +238,7 @@ export function Products() {
             Our Delicious Products
           </h2>
           <p className="text-gray-600">
-            Carefully crafted recipes tailored to each stage of your baby's growth
+            Delicious recipes crafted with care for growing babies
           </p>
         </div>
         
@@ -276,7 +276,8 @@ export function Products() {
                   <span className="text-gray-900 font-semibold">${product.price.toFixed(2)}</span>
                   <Button
                     size="sm"
-                    className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white"
+                    className="text-white"
+                    style={{ background: 'linear-gradient(to right, #f49759, #dc2626)' }}
                     onClick={() => {
                       setSelectedProduct(product);
                       setQuantity(1);
@@ -290,12 +291,6 @@ export function Products() {
               </div>
             </div>
           ))}
-        </div>
-        
-        <div className="text-center mt-12">
-          <Button size="lg" variant="outline" className="border-orange-500 text-orange-700 hover:bg-orange-50">
-            Show more details
-          </Button>
         </div>
       </div>
 
@@ -340,7 +335,8 @@ export function Products() {
           <DialogFooter>
             <Button variant="outline" onClick={() => setIsDialogOpen(false)}>Cancel</Button>
             <Button
-              className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white"
+              className="text-white"
+              style={{ background: 'linear-gradient(to right, #f49759, #dc2626)' }}
               onClick={() => {
                 if (!selectedProduct) return;
                 addToCart({
@@ -367,7 +363,7 @@ export function Products() {
             <DialogTitle>Successfully added to cart</DialogTitle>
           </DialogHeader>
           <DialogFooter>
-            <Button onClick={() => setIsSuccessOpen(false)} className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white">OK</Button>
+            <Button onClick={() => setIsSuccessOpen(false)} className="text-white" style={{ background: 'linear-gradient(to right, #f49759, #dc2626)' }}>OK</Button>
           </DialogFooter>
         </DialogContent>
       </Dialog>

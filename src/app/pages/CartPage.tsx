@@ -136,7 +136,7 @@ export function CartPage() {
 
               {/* Checkout Button */}
               <Link to="/checkout" className="w-full">
-                <Button className="w-full bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white">
+                <Button className="w-full text-white" style={{ background: 'linear-gradient(to right, #f49759, #dc2626)' }}>
                   Proceed to Checkout
                 </Button>
               </Link>

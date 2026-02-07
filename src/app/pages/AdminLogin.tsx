@@ -55,7 +55,7 @@ export function AdminLogin() {
         <div className="text-center mb-8">
           <div className="inline-block mb-6">
             <ImageWithFallback
-              src="/images/teenylogo.jpg"
+              src="/images/teeny logo.png"
               alt="Teeny Logo"
               className="h-16 w-auto"
             />
@@ -111,7 +111,8 @@ export function AdminLogin() {
             <Button
               type="submit"
               disabled={loading}
-              className="w-full bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white disabled:opacity-50"
+              className="w-full text-white disabled:opacity-50"
+              style={{ background: 'linear-gradient(to right, #f49759, #dc2626)' }}
             >
               {loading ? 'Signing in...' : 'Sign In'}
             </Button>

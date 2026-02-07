@@ -142,7 +142,8 @@ export function CheckoutPage() {
             <p className="text-gray-600 mb-8">We will contact you soon with delivery details.</p>
             <Button
               onClick={() => navigate('/')}
-              className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white"
+              className="text-white"
+              style={{ background: 'linear-gradient(to right, #f49759, #dc2626)' }}
             >
               Back to Home
             </Button>
@@ -247,7 +248,8 @@ export function CheckoutPage() {
                 <Button
                   type="submit"
                   disabled={loading}
-                  className="w-full bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white disabled:opacity-50"
+                  className="w-full text-white disabled:opacity-50"
+                  style={{ background: 'linear-gradient(to right, #f49759, #dc2626)' }}
                 >
                   {loading ? 'Placing Order...' : 'Place Order'}
                 </Button>

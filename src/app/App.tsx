@@ -4,6 +4,7 @@ import { Features } from './components/Features';
 import { Products } from './components/Products';
 import { About } from './components/About';
 import { Testimonials } from './components/Testimonials';
+import { FAQ } from './components/FAQ';
 import { Footer } from './components/Footer';
 
 export default function App() {
@@ -16,6 +17,7 @@ export default function App() {
         <Products />
         <About />
         <Testimonials />
+        <FAQ />
       </main>
       <Footer />
     </div>

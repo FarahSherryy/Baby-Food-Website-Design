@@ -5,12 +5,12 @@ import { Button } from './ui/button';
 import { Carousel, CarouselContent, CarouselItem, type CarouselApi } from './ui/carousel';
 
 const values = [
-  'No artificial colors or flavors',
+  'Ready in 1-2 mins',
+  'Steamed and freeze-dried',
+  'Only pure ingredients',
   'No preservatives or additives',
-  'Non-GMO verified ingredients',
-  'BPA-free packaging',
-  'Certified organic produce',
-  'Made fresh daily'
+  'Free from salt, sugar and oil',
+  'Authentic Lebanese Cuisine'
 ];
 
 export function About() {
@@ -31,7 +31,7 @@ export function About() {
   ];
 
   return (
-    <section id="about" className="py-16 md:py-24 bg-gradient-to-br from-lime-50 via-purple-50 to-yellow-50">
+    <section id="about" className="py-16 md:py-24 overflow-hidden" style={{ background: 'linear-gradient(to bottom right, #f0fdf4, #f3f4f6, #fffbeb)' }}>
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="order-2 md:order-1 rounded-3xl overflow-hidden shadow-2xl">
@@ -51,34 +51,32 @@ export function About() {
           </div>
           
           <div className="space-y-6 order-1 md:order-2">
-            <div className="inline-block px-4 py-2 bg-yellow-100 text-yellow-700 rounded-full">
+            <div className="inline-block px-4 py-2 rounded-full" style={{ backgroundColor: '#fef3c7', color: '#92400e' }}>
               🥕 Our Story
             </div>
             
-            <h2 className="text-gray-900">
-              Nutritious Baby Food That Moms Can Trust
+            <h2 className="text-gray-900" style={{ color: '#1a1a1a' }}>
+              Nutritious Baby Food That Parents Can Trust
             </h2>
             
-            <p className="text-gray-600">
-              Busy moms deserve a break. We started Teeny to make feeding your baby easier without sacrificing nutrition. 
-              Our certified organic baby food is freeze dried and ready instantly just add water. 
-              Pure ingredients, zero preservatives, maximum convenience
+            <p style={{ color: '#595a5a' }}>
+              Teeny was born from real-life parenting adventures and a lot of love.
+              As food-scientist moms, we wanted baby meals that are delicious, nutritious, and totally fuss-free.
+              We take real fruits, vegetables, and grains, gently freeze-dry them to keep all the goodness, 
+              and turn them into pouches that little hands can enjoy. 
+              Our mission? To make mealtime joyful, stress-free, and full of smiles, for both babies and parents.
             </p>
             
             <div className="grid sm:grid-cols-2 gap-3">
               {values.map((value, index) => (
                 <div key={index} className="flex items-start gap-2">
-                  <div className="bg-lime-100 p-1 rounded-full mt-0.5">
-                    <Check className="size-4 text-lime-600" />
+                  <div className="p-1 rounded-full mt-0.5" style={{ backgroundColor: '#e0f7f4' }}>
+                    <Check className="size-4" style={{ color: '#2d9687' }} />
                   </div>
-                  <span className="text-gray-700">{value}</span>
+                  <span style={{ color: '#1a1a1a' }}>{value}</span>
                 </div>
               ))}
             </div>
-            
-            <Button size="lg" className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white">
-              Learn More About Us
-            </Button>
           </div>
         </div>
       </div>

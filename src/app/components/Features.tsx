@@ -3,35 +3,31 @@ import { Leaf, Shield, Heart, Sparkles } from 'lucide-react';
 const features = [
   {
     icon: Leaf,
-    title: '100% Organic',
-    description: 'All our ingredients are certified organic, grown without harmful pesticides or chemicals.',
-    color: 'lime',
-    bgColor: 'bg-lime-100',
-    textColor: 'text-lime-600'
+    title: 'Pure Ingredients',
+    description: 'Carefully selected fruits, vegetables, and grains. 100% natural ingredients you can trust.',
+    bgColor: '#e0f7f4',
+    iconColor: '#2d9687'
   },
   {
     icon: Shield,
-    title: 'Safety First',
-    description: 'Rigorously tested and prepared in certified facilities following the highest safety standards.',
-    color: 'purple',
-    bgColor: 'bg-purple-100',
-    textColor: 'text-purple-600'
+    title: 'Steamed and freeze-dried',
+    description: 'Gently steamed, carefully freeze-dried. All the goodness locked in.',
+    bgColor: '#fef3c7',
+    iconColor: '#f49759'
   },
   {
     icon: Heart,
-    title: 'Nutrient Rich',
-    description: 'Packed with essential vitamins, minerals, and nutrients for your baby\'s healthy development.',
-    color: 'pink',
-    bgColor: 'bg-pink-100',
-    textColor: 'text-pink-600'
+    title: 'Pure & Simple',
+    description: ' Only real ingredients, no presevations, additives, oil, salt, sugar, or artificial flavors.',
+    bgColor: '#fee2e2',
+    iconColor: '#dc2626'
   },
   {
     icon: Sparkles,
-    title: 'Fresh & Pure',
-    description: 'Made fresh with real ingredients, no preservatives, additives, or artificial flavors.',
-    color: 'yellow',
-    bgColor: 'bg-yellow-100',
-    textColor: 'text-yellow-600'
+    title: 'Varied textures and diverse',
+    description: 'Meals crafted with textures and flavors perfect for babies at every stage.',
+    bgColor: '#fef3c7',
+    iconColor: '#f49759'
   }
 ];
 
@@ -40,10 +36,10 @@ export function Features() {
     <section id="benefits" className="py-16 md:py-24 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-gray-900 mb-4">
+          <h2 className="mb-4" style={{ color: '#1a1a1a' }}>
             Why Parents Trust Teeny
           </h2>
-          <p className="text-gray-600">
+          <p style={{ color: '#595a5a' }}>
             We're committed to providing the healthiest, most nutritious food for your little one
           </p>
         </div>
@@ -54,13 +50,14 @@ export function Features() {
             return (
               <div 
                 key={index}
-                className="p-6 rounded-2xl bg-gradient-to-br from-gray-50 to-white border border-gray-100 hover:shadow-lg transition-shadow"
+                className="p-6 rounded-2xl border hover:shadow-lg transition-shadow"
+                style={{ backgroundColor: '#f9f9f9', borderColor: '#e0e0e0' }}
               >
-                <div className={`inline-flex p-3 rounded-xl ${feature.bgColor} mb-4`}>
-                  <Icon className={`size-6 ${feature.textColor}`} />
+                <div className="inline-flex p-3 rounded-xl mb-4" style={{ backgroundColor: feature.bgColor }}>
+                  <Icon className="size-6" style={{ color: feature.iconColor }} />
                 </div>
-                <h3 className="text-gray-900 mb-2">{feature.title}</h3>
-                <p className="text-gray-600">{feature.description}</p>
+                <h3 className="mb-2" style={{ color: '#1a1a1a' }}>{feature.title}</h3>
+                <p style={{ color: '#595a5a' }}>{feature.description}</p>
               </div>
             );
           })}

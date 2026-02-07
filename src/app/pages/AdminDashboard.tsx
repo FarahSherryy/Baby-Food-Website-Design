@@ -155,7 +155,7 @@ export function AdminDashboard() {
         <div className="max-w-7xl mx-auto px-4 py-6 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <ImageWithFallback
-              src="/images/teenylogo.jpg"
+              src="/images/teeny logo.png"
               alt="Teeny Logo"
               className="h-10 w-auto"
             />
